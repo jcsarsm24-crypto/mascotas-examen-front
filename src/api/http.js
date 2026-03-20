@@ -2,7 +2,7 @@ import axios from 'axios'
 
 const API_BASE_URL =
   import.meta.env.VITE_API_URL ||
-  (import.meta.env.DEV ? '/api' : 'https://mascotas-spring.onrender.com')
+  (import.meta.env.DEV ? '/api' : 'https://mascotas-examen-back.onrender.com')
 
 export const http = axios.create({
   baseURL: API_BASE_URL,
