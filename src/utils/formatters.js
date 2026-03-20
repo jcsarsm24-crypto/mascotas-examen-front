@@ -1,7 +1,8 @@
 export function formatCurrency(amount) {
-  return new Intl.NumberFormat('es-PE', {
-    style: 'currency',
-    currency: 'PEN',
+  const formattedAmount = new Intl.NumberFormat('es-MX', {
     minimumFractionDigits: 2,
+    maximumFractionDigits: 2,
   }).format(Number(amount || 0))
+
+  return `${formattedAmount}mx`
 }
